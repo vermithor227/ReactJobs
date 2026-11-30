@@ -1,0 +1,1404 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Senior React Developer",
+      "type": "Full-Time",
+      "description": "We are seeking a talented Front-End Developer to join our team in Boston, MA. The ideal candidate will have strong skills in HTML, CSS, and JavaScript, with experience working with modern JavaScript frameworks such as React or Angular.",
+      "location": "Boston, MA",
+      "salary": "$70K - $80K",
+      "company": {
+        "name": "NewTek Solutions",
+        "description": "NewTek Solutions is a leading technology company specializing in web development and digital solutions. We pride ourselves on delivering high-quality products and services.",
+        "contactEmail": "contact@teksolutions.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Front-End Engineer (React & Redux)",
+      "type": "Full-Time",
+      "location": "Miami, FL",
+      "description": "Join our team as a Front-End Developer in sunny Miami, FL. We are looking for a motivated individual with a passion for crafting beautiful and responsive web applications.",
+      "salary": "$70K - $80K",
+      "company": {
+        "name": "Veneer Solutions",
+        "description": "Veneer Solutions is a creative agency specializing in digital design and development.",
+        "contactEmail": "contact@loremipsum.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "3",
+      "title": "React.js Dev",
+      "type": "Full-Time",
+      "location": "Brooklyn, NY",
+      "description": "Are you passionate about front-end development? Join our team in vibrant Brooklyn, NY, and work on exciting projects that make a difference.",
+      "salary": "$70K - $80K",
+      "company": {
+        "name": "Dolor Cloud",
+        "description": "Dolor Cloud is a leading technology company specializing in digital solutions for businesses of all sizes.",
+        "contactEmail": "contact@dolorsitamet.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "4",
+      "title": "React Front-End Developer",
+      "type": "Part-Time",
+      "description": "Join our team as a Part-Time Front-End Developer in Phoenix, AZ. We are looking for a self-motivated individual with a passion for creating engaging user experiences.",
+      "location": "Phoenix, AZ",
+      "salary": "$60K - $70K",
+      "company": {
+        "name": "Alpha Elite",
+        "description": "Alpha Elite is a dynamic startup specializing in digital marketing and web development.",
+        "contactEmail": "contact@adipisicingelit.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "5",
+      "title": "Full Stack React Developer",
+      "type": "Full-Time",
+      "description": "Exciting opportunity for a Full-Time Front-End Developer in bustling Atlanta, GA. We are seeking a talented individual with a passion for building scalable web applications.",
+      "location": "Atlanta, GA",
+      "salary": "$90K - $100K",
+      "company": {
+        "name": "Browning Technologies",
+        "description": "Browning Technologies is a rapidly growing technology company specializing in e-commerce solutions.",
+        "contactEmail": "contact@consecteturadipisicing.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "6",
+      "title": "React Native Developer",
+      "type": "Full-Time",
+      "description": "Join our team as a Mobile Developer in beautiful Portland, OR. We are looking for a skilled individual to help us create innovative mobile solutions.",
+      "location": "Portland, OR",
+      "salary": "$100K - $110K",
+      "company": {
+        "name": "Port Solutions INC",
+        "description": "Port Solutions is a leading technology company specializing in software development.",
+        "contactEmail": "contact@ipsumlorem.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "7",
+      "title": "Node.js Backend Engineer",
+      "type": "Full-Time",
+      "description": "We are seeking a Backend Engineer with strong expertise in Node.js and PostgreSQL to build robust APIs.",
+      "location": "Austin, TX",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "Apex Cloud Systems",
+        "description": "Apex Cloud Systems provides enterprise cloud integration solutions.",
+        "contactEmail": "jobs@apexcloud.com",
+        "contactPhone": "555-010-0007"
+      }
+    },
+    {
+      "id": "8",
+      "title": "Lead Vue.js Developer",
+      "type": "Full-Time",
+      "description": "Lead a team of front-end developers building next-generation SaaS tools using Vue 3 and Tailwind CSS.",
+      "location": "Remote",
+      "salary": "$120K - $135K",
+      "company": {
+        "name": "SaaSify Inc",
+        "description": "SaaSify builds scalable productivity applications for enterprise clients.",
+        "contactEmail": "careers@saasify.io",
+        "contactPhone": "555-010-0008"
+      }
+    },
+    {
+      "id": "9",
+      "title": "Junior Web Developer",
+      "type": "Internship",
+      "description": "Great entry-level opportunity for a passionate developer looking to learn React and modern JavaScript.",
+      "location": "Chicago, IL",
+      "salary": "$40K - $50K",
+      "company": {
+        "name": "BrightByte Media",
+        "description": "BrightByte Media is a digital agency creating marketing platforms for local businesses.",
+        "contactEmail": "hr@brightbyte.com",
+        "contactPhone": "555-010-0009"
+      }
+    },
+    {
+      "id": "10",
+      "title": "Python / Django Developer",
+      "type": "Full-Time",
+      "description": "Looking for a Python developer to maintain back-end architecture and integrate web services.",
+      "location": "Denver, CO",
+      "salary": "$85K - $95K",
+      "company": {
+        "name": "Summit Tech Labs",
+        "description": "Summit Tech Labs builds data-driven web tools for logistics companies.",
+        "contactEmail": "talent@summittech.com",
+        "contactPhone": "555-010-0010"
+      }
+    },
+    {
+      "id": "11",
+      "title": "UI/UX Designer & Developer",
+      "type": "Full-Time",
+      "description": "Combine user research, prototyping, and front-end development using HTML, CSS, and Figma.",
+      "location": "Seattle, WA",
+      "salary": "$80K - $95K",
+      "company": {
+        "name": "Pixel Studio",
+        "description": "Pixel Studio creates user-centered designs and custom web interfaces.",
+        "contactEmail": "hello@pixelstudio.design",
+        "contactPhone": "555-010-0011"
+      }
+    },
+    {
+      "id": "12",
+      "title": "DevOps Engineer",
+      "type": "Full-Time",
+      "description": "Help us manage AWS infrastructure, Docker containers, and automated CI/CD deployment pipelines.",
+      "location": "San Francisco, CA",
+      "salary": "$130K - $150K",
+      "company": {
+        "name": "CloudSphere",
+        "description": "CloudSphere provides managed cloud security and deployment infrastructure.",
+        "contactEmail": "jobs@cloudsphere.io",
+        "contactPhone": "555-010-0012"
+      }
+    },
+    {
+      "id": "13",
+      "title": "Next.js Front-End Specialist",
+      "type": "Contract",
+      "description": "Looking for a Next.js developer to optimize SSR/SSG workflows for a high-traffic e-commerce portal.",
+      "location": "Remote",
+      "salary": "$80/hr - $95/hr",
+      "company": {
+        "name": "Velo Commerce",
+        "description": "Velo Commerce scales high-performance stores for global brands.",
+        "contactEmail": "recruiting@velocommerce.com",
+        "contactPhone": "555-010-0013"
+      }
+    },
+    {
+      "id": "14",
+      "title": "TypeScript Software Engineer",
+      "type": "Full-Time",
+      "description": "Build high-throughput microservices using TypeScript, Node.js, and GraphQL in an agile setup.",
+      "location": "New York, NY",
+      "salary": "$115K - $130K",
+      "company": {
+        "name": "FinTech Matrix",
+        "description": "FinTech Matrix powers modern payment platforms and real-time transaction processing.",
+        "contactEmail": "careers@fintechmatrix.com",
+        "contactPhone": "555-010-0014"
+      }
+    },
+    {
+      "id": "15",
+      "title": "Angular Specialist",
+      "type": "Full-Time",
+      "description": "Join our enterprise team migrating legacy applications to the latest Angular framework.",
+      "location": "Dallas, TX",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "Nexus Systems",
+        "description": "Nexus Systems builds enterprise resource platforms for healthcare providers.",
+        "contactEmail": "hr@nexussystems.org",
+        "contactPhone": "555-010-0015"
+      }
+    },
+    {
+      "id": "16",
+      "title": "iOS Swift Developer",
+      "type": "Full-Time",
+      "description": "Develop and maintain native iOS applications using Swift and SwiftUI with a focus on performance.",
+      "location": "Los Angeles, CA",
+      "salary": "$105K - $125K",
+      "company": {
+        "name": "AppSphere Studios",
+        "description": "AppSphere builds award-winning mobile games and social utilities.",
+        "contactEmail": "contact@appsphere.com",
+        "contactPhone": "555-010-0016"
+      }
+    },
+    {
+      "id": "17",
+      "title": "Android Kotlin Engineer",
+      "type": "Full-Time",
+      "description": "Looking for an experienced Android developer proficient in Kotlin, Jetpack Compose, and clean architecture.",
+      "location": "Austin, TX",
+      "salary": "$100K - $120K",
+      "company": {
+        "name": "MobileWorks",
+        "description": "MobileWorks delivers mobile software for enterprise automation.",
+        "contactEmail": "jobs@mobileworks.io",
+        "contactPhone": "555-010-0017"
+      }
+    },
+    {
+      "id": "18",
+      "title": "Flutter Developer",
+      "type": "Part-Time",
+      "description": "Build cross-platform mobile apps for iOS and Android using Dart and Flutter framework.",
+      "location": "Remote",
+      "salary": "$50K - $65K",
+      "company": {
+        "name": "CrossApp Tech",
+        "description": "CrossApp Tech specializes in multi-platform mobile application development.",
+        "contactEmail": "info@crossapptech.com",
+        "contactPhone": "555-010-0018"
+      }
+    },
+    {
+      "id": "19",
+      "title": "Data Engineer (Python & Spark)",
+      "type": "Full-Time",
+      "description": "Design and build data pipelines, manage ETL processes, and optimize database queries.",
+      "location": "Chicago, IL",
+      "salary": "$110K - $130K",
+      "company": {
+        "name": "DataPulse Analytics",
+        "description": "DataPulse helps organizations transform raw data into actionable insights.",
+        "contactEmail": "careers@datapulse.io",
+        "contactPhone": "555-010-0019"
+      }
+    },
+    {
+      "id": "20",
+      "title": "Full Stack PHP / Laravel Developer",
+      "type": "Full-Time",
+      "description": "Maintain existing custom web applications built on Laravel and Vue.js.",
+      "location": "Orlando, FL",
+      "salary": "$75K - $85K",
+      "company": {
+        "name": "SunState Interactive",
+        "description": "SunState Interactive provides web solutions and e-commerce setups.",
+        "contactEmail": "hr@sunstate.com",
+        "contactPhone": "555-010-0020"
+      }
+    },
+    {
+      "id": "21",
+      "title": "QA Automation Engineer",
+      "type": "Full-Time",
+      "description": "Develop automated testing scripts using Cypress and Selenium for web applications.",
+      "location": "Raleigh, NC",
+      "salary": "$80K - $95K",
+      "company": {
+        "name": "QualityFirst Labs",
+        "description": "QualityFirst delivers automated testing suites and software verification.",
+        "contactEmail": "jobs@qualityfirst.com",
+        "contactPhone": "555-010-0021"
+      }
+    },
+    {
+      "id": "22",
+      "title": "Golang Backend Developer",
+      "type": "Full-Time",
+      "description": "Build high-performance, low-latency microservices using Go and gRPC.",
+      "location": "San Jose, CA",
+      "salary": "$125K - $145K",
+      "company": {
+        "name": "FastScale Tech",
+        "description": "FastScale develops distributed systems for cloud infrastructure.",
+        "contactEmail": "careers@fastscale.io",
+        "contactPhone": "555-010-0022"
+      }
+    },
+    {
+      "id": "23",
+      "title": "WordPress / WooCommerce Developer",
+      "type": "Contract",
+      "description": "Custom theme development and API integration for WooCommerce online stores.",
+      "location": "Remote",
+      "salary": "$45K - $60K",
+      "company": {
+        "name": "WebCraft Digital",
+        "description": "WebCraft designs custom content management systems and e-commerce websites.",
+        "contactEmail": "support@webcraftdigital.com",
+        "contactPhone": "555-010-0023"
+      }
+    },
+    {
+      "id": "24",
+      "title": "Senior React Developer",
+      "type": "Full-Time",
+      "description": "Architect high-volume web platforms using React, Redux Toolkit, and Tailwind CSS.",
+      "location": "San Diego, CA",
+      "salary": "$110K - $125K",
+      "company": {
+        "name": "Oceanic Digital",
+        "description": "Oceanic Digital builds custom software for maritime logistics.",
+        "contactEmail": "hr@oceanicdigital.com",
+        "contactPhone": "555-010-0024"
+      }
+    },
+    {
+      "id": "25",
+      "title": "Ruby on Rails Developer",
+      "type": "Full-Time",
+      "description": "Join our team to scale our primary SaaS product using Ruby on Rails and PostgreSQL.",
+      "location": "Salt Lake City, UT",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "Beehive Software",
+        "description": "Beehive Software develops operational management tools for small businesses.",
+        "contactEmail": "jobs@beehivesoftware.com",
+        "contactPhone": "555-010-0025"
+      }
+    },
+    {
+      "id": "26",
+      "title": "AI / Machine Learning Engineer",
+      "type": "Full-Time",
+      "description": "Implement machine learning models using Python, PyTorch, and NLP technologies.",
+      "location": "Boston, MA",
+      "salary": "$135K - $160K",
+      "company": {
+        "name": "NeuroTech Solutions",
+        "description": "NeuroTech focuses on practical AI solutions for data intelligence.",
+        "contactEmail": "ai@neurotech.com",
+        "contactPhone": "555-010-0026"
+      }
+    },
+    {
+      "id": "27",
+      "title": "Cybersecurity Engineer",
+      "type": "Full-Time",
+      "description": "Monitor network traffic, perform vulnerability assessments, and secure application code.",
+      "location": "Washington, DC",
+      "salary": "$115K - $135K",
+      "company": {
+        "name": "Aegis Security Tech",
+        "description": "Aegis delivers cybersecurity compliance and monitoring solutions.",
+        "contactEmail": "recruitment@aegissec.com",
+        "contactPhone": "555-010-0027"
+      }
+    },
+    {
+      "id": "28",
+      "title": "Front-End Developer (Svelte/SvelteKit)",
+      "type": "Part-Time",
+      "description": "Build ultra-fast web interfaces using SvelteKit and modern Web APIs.",
+      "location": "Remote",
+      "salary": "$55K - $70K",
+      "company": {
+        "name": "SwiftWeb Labs",
+        "description": "SwiftWeb explores lightweight web solutions and cutting-edge frameworks.",
+        "contactEmail": "hello@swiftweb.dev",
+        "contactPhone": "555-010-0028"
+      }
+    },
+    {
+      "id": "29",
+      "title": "Java Enterprise Software Engineer",
+      "type": "Full-Time",
+      "description": "Develop scalable backend systems using Java 17, Spring Boot, and Microservices.",
+      "location": "Columbus, OH",
+      "salary": "$100K - $115K",
+      "company": {
+        "name": "Midwest Tech Corp",
+        "description": "Midwest Tech powers enterprise logistics and supply chain networks.",
+        "contactEmail": "careers@midwesttech.com",
+        "contactPhone": "555-010-0029"
+      }
+    },
+    {
+      "id": "30",
+      "title": "Full Stack Engineer (React & Node)",
+      "type": "Full-Time",
+      "description": "Work across the entire stack building collaborative canvas applications and real-time tools.",
+      "location": "Austin, TX",
+      "salary": "$105K - $120K",
+      "company": {
+        "name": "CollabWorks",
+        "description": "CollabWorks builds productivity platforms for distributed teams.",
+        "contactEmail": "jobs@collabworks.com",
+        "contactPhone": "555-010-0030"
+      }
+    },
+    {
+      "id": "31",
+      "title": "C# / .NET Core Engineer",
+      "type": "Full-Time",
+      "description": "Maintain enterprise backends, web APIs, and Azure integration using C# and .NET Core.",
+      "location": "Houston, TX",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "LoneStar Software",
+        "description": "LoneStar Software delivers enterprise solutions for the energy sector.",
+        "contactEmail": "hr@lonestarsoft.com",
+        "contactPhone": "555-010-0031"
+      }
+    },
+    {
+      "id": "32",
+      "title": "Front-End Web Developer",
+      "type": "Full-Time",
+      "description": "Create accessible and responsive web designs using HTML5, SCSS, and JavaScript.",
+      "location": "Philadelphia, PA",
+      "salary": "$70K - $80K",
+      "company": {
+        "name": "Keystone Interactive",
+        "description": "Keystone Interactive is a full-service web design and marketing agency.",
+        "contactEmail": "contact@keystoneinter.com",
+        "contactPhone": "555-010-0032"
+      }
+    },
+    {
+      "id": "33",
+      "title": "Product Manager (Technical)",
+      "type": "Full-Time",
+      "description": "Bridge the gap between business requirements and engineering execution for web platforms.",
+      "location": "New York, NY",
+      "salary": "$120K - $140K",
+      "company": {
+        "name": "Metro Product Group",
+        "description": "Metro Product Group drives innovative software development for fintech startups.",
+        "contactEmail": "pm@metroproduct.com",
+        "contactPhone": "555-010-0033"
+      }
+    },
+    {
+      "id": "34",
+      "title": "GraphQL API Architect",
+      "type": "Contract",
+      "description": "Design unified GraphQL schemas across multiple backend microservices.",
+      "location": "Remote",
+      "salary": "$90/hr - $110/hr",
+      "company": {
+        "name": "DataBridge Tech",
+        "description": "DataBridge simplifies internal data federation for modern applications.",
+        "contactEmail": "careers@databridge.io",
+        "contactPhone": "555-010-0034"
+      }
+    },
+    {
+      "id": "35",
+      "title": "Site Reliability Engineer (SRE)",
+      "type": "Full-Time",
+      "description": "Ensure high availability and scalability of our cloud-based SaaS infrastructure.",
+      "location": "Seattle, WA",
+      "salary": "$130K - $150K",
+      "company": {
+        "name": "Uptime Cloud",
+        "description": "Uptime Cloud builds monitoring and reliability products.",
+        "contactEmail": "sre-jobs@uptimecloud.com",
+        "contactPhone": "555-010-0035"
+      }
+    },
+    {
+      "id": "36",
+      "title": "React UI Developer",
+      "type": "Full-Time",
+      "description": "Focus on crafting accessible component libraries using React, Storybook, and CSS Modules.",
+      "location": "Minneapolis, MN",
+      "salary": "$85K - $95K",
+      "company": {
+        "name": "NorthStar Media",
+        "description": "NorthStar Media creates publication tools and interactive media applications.",
+        "contactEmail": "jobs@northstarmedia.com",
+        "contactPhone": "555-010-0036"
+      }
+    },
+    {
+      "id": "37",
+      "title": "Cloud Architect (AWS / Azure)",
+      "type": "Full-Time",
+      "description": "Design cloud architecture, security standards, and cost-effective serverless services.",
+      "location": "Atlanta, GA",
+      "salary": "$140K - $165K",
+      "company": {
+        "name": "Skyline Networks",
+        "description": "Skyline Networks delivers managed IT and cloud architecture solutions.",
+        "contactEmail": "info@skylinenetworks.com",
+        "contactPhone": "555-010-0037"
+      }
+    },
+    {
+      "id": "38",
+      "title": "E-commerce Front-End Specialist",
+      "type": "Full-Time",
+      "description": "Build high-converting storefront UI using React, Shopify Storefront API, and Tailwind.",
+      "location": "Miami, FL",
+      "salary": "$80K - $95K",
+      "company": {
+        "name": "Palm Commerce",
+        "description": "Palm Commerce scales digital storefronts for retail brands.",
+        "contactEmail": "careers@palmcommerce.com",
+        "contactPhone": "555-010-0038"
+      }
+    },
+    {
+      "id": "39",
+      "title": "Embedded C++ Developer",
+      "type": "Full-Time",
+      "description": "Develop low-level software for IoT hardware and smart home devices.",
+      "location": "Detroit, MI",
+      "salary": "$95K - $115K",
+      "company": {
+        "name": "AutoConnect Systems",
+        "description": "AutoConnect engineers IoT embedded systems for automotive hardware.",
+        "contactEmail": "jobs@autoconnect.com",
+        "contactPhone": "555-010-0039"
+      }
+    },
+    {
+      "id": "40",
+      "title": "Lead Software Engineer",
+      "type": "Full-Time",
+      "description": "Lead full stack team executing agile sprints, code reviews, and architecture decisions.",
+      "location": "Denver, CO",
+      "salary": "$135K - $155K",
+      "company": {
+        "name": "Frontier Tech",
+        "description": "Frontier Tech powers SaaS solutions for renewable energy providers.",
+        "contactEmail": "recruiting@frontiertech.com",
+        "contactPhone": "555-010-0040"
+      }
+    },
+    {
+      "id": "41",
+      "title": "React Native Mobile Developer",
+      "type": "Contract",
+      "description": "Build cross-platform mobile apps for iOS and Android with integrated Stripe payments.",
+      "location": "Remote",
+      "salary": "$75/hr - $90/hr",
+      "company": {
+        "name": "AppCraft Solutions",
+        "description": "AppCraft creates custom mobile applications for retail clients.",
+        "contactEmail": "hello@appcraft.dev",
+        "contactPhone": "555-010-0041"
+      }
+    },
+    {
+      "id": "42",
+      "title": "Database Administrator (PostgreSQL)",
+      "type": "Full-Time",
+      "description": "Optimize database performance, perform backup routines, and manage security access.",
+      "location": "Phoenix, AZ",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "DataVault Inc",
+        "description": "DataVault provides enterprise data storage and database management.",
+        "contactEmail": "dba@datavault.com",
+        "contactPhone": "555-010-0042"
+      }
+    },
+    {
+      "id": "43",
+      "title": "Front-End Developer (Design Systems)",
+      "type": "Full-Time",
+      "description": "Build and maintain a reusable UI component library using Web Components and React.",
+      "location": "San Francisco, CA",
+      "salary": "$115K - $130K",
+      "company": {
+        "name": "DesignCode Studio",
+        "description": "DesignCode builds modular UI kits for enterprise applications.",
+        "contactEmail": "careers@designcode.io",
+        "contactPhone": "555-010-0043"
+      }
+    },
+    {
+      "id": "44",
+      "title": "Blockchain / Web3 Developer",
+      "type": "Full-Time",
+      "description": "Develop smart contracts using Solidity and frontend integrations using Ethers.js.",
+      "location": "Remote",
+      "salary": "$125K - $150K",
+      "company": {
+        "name": "ChainLabs",
+        "description": "ChainLabs builds decentralized platforms and smart contract infrastructure.",
+        "contactEmail": "jobs@chainlabs.io",
+        "contactPhone": "555-010-0044"
+      }
+    },
+    {
+      "id": "45",
+      "title": "Full Stack JavaScript Developer",
+      "type": "Full-Time",
+      "description": "Work on React frontends and Node.js backends within a modern microservices ecosystem.",
+      "location": "Boston, MA",
+      "salary": "$100K - $115K",
+      "company": {
+        "name": "Beacon Interactive",
+        "description": "Beacon Interactive develops software tools for educational institutions.",
+        "contactEmail": "hr@beaconinteractive.com",
+        "contactPhone": "555-010-0045"
+      }
+    },
+    {
+      "id": "46",
+      "title": "System Administrator",
+      "type": "Full-Time",
+      "description": "Manage Linux servers, internal network infrastructure, and system backups.",
+      "location": "Indianapolis, IN",
+      "salary": "$70K - $85K",
+      "company": {
+        "name": "CoreNet Systems",
+        "description": "CoreNet provides managed IT infrastructure services to regional businesses.",
+        "contactEmail": "jobs@corenetsystems.com",
+        "contactPhone": "555-010-0046"
+      }
+    },
+    {
+      "id": "47",
+      "title": "Front-End Engineer (Angular)",
+      "type": "Full-Time",
+      "description": "Develop web interfaces using Angular, RxJS, and enterprise CSS frameworks.",
+      "location": "Charlotte, NC",
+      "salary": "$85K - $100K",
+      "company": {
+        "name": "Carolina Tech",
+        "description": "Carolina Tech offers financial technology integrations and banking portals.",
+        "contactEmail": "careers@carolinatech.com",
+        "contactPhone": "555-010-0047"
+      }
+    },
+    {
+      "id": "48",
+      "title": "Technical Writer",
+      "type": "Part-Time",
+      "description": "Create API documentation, integration guides, and developer tutorials.",
+      "location": "Remote",
+      "salary": "$45K - $55K",
+      "company": {
+        "name": "DocuTech Publishing",
+        "description": "DocuTech specializes in technical documentation for software tools.",
+        "contactEmail": "jobs@docutech.io",
+        "contactPhone": "555-010-0048"
+      }
+    },
+    {
+      "id": "49",
+      "title": "Senior Vue.js Engineer",
+      "type": "Full-Time",
+      "description": "Build dynamic web dashboards using Vue 3, Pinia, and Vite.",
+      "location": "Nashville, TN",
+      "salary": "$105K - $120K",
+      "company": {
+        "name": "MusicCity Tech",
+        "description": "MusicCity Tech builds streaming and event management applications.",
+        "contactEmail": "hr@musiccitytech.com",
+        "contactPhone": "555-010-0049"
+      }
+    },
+    {
+      "id": "50",
+      "title": "Microservices Backend Developer",
+      "type": "Full-Time",
+      "description": "Develop scalable backends with Java Spring Boot and Kafka event streams.",
+      "location": "Chicago, IL",
+      "salary": "$110K - $128K",
+      "company": {
+        "name": "UrbanScale Software",
+        "description": "UrbanScale creates enterprise backend infrastructure for smart cities.",
+        "contactEmail": "careers@urbanscale.com",
+        "contactPhone": "555-010-0050"
+      }
+    },
+    {
+      "id": "51",
+      "title": "Staff React Engineer",
+      "type": "Full-Time",
+      "description": "Provide technical leadership across multiple frontend teams developing SaaS tools.",
+      "location": "New York, NY",
+      "salary": "$150K - $175K",
+      "company": {
+        "name": "Apex Web Tech",
+        "description": "Apex Web Tech builds scalable enterprise applications.",
+        "contactEmail": "talent@apexweb.com",
+        "contactPhone": "555-010-0051"
+      }
+    },
+    {
+      "id": "52",
+      "title": "Front-End Developer (Tailwind & React)",
+      "type": "Full-Time",
+      "description": "Convert Figma designs into pixel-perfect React components styled with Tailwind CSS.",
+      "location": "Austin, TX",
+      "salary": "$80K - $95K",
+      "company": {
+        "name": "Crafted Digital",
+        "description": "Crafted Digital is a boutique web production agency.",
+        "contactEmail": "jobs@crafteddigital.com",
+        "contactPhone": "555-010-0052"
+      }
+    },
+    {
+      "id": "53",
+      "title": "Serverless AWS Developer",
+      "type": "Full-Time",
+      "description": "Build cloud-native applications using AWS Lambda, API Gateway, and DynamoDB.",
+      "location": "Seattle, WA",
+      "salary": "$115K - $135K",
+      "company": {
+        "name": "CloudNative Solutions",
+        "description": "CloudNative helps enterprises transition to serverless architectures.",
+        "contactEmail": "careers@cloudnative.io",
+        "contactPhone": "555-010-0053"
+      }
+    },
+    {
+      "id": "54",
+      "title": "React & Redux Developer",
+      "type": "Full-Time",
+      "description": "Maintain complex state management systems in enterprise web applications.",
+      "location": "Tampa, FL",
+      "salary": "$85K - $98K",
+      "company": {
+        "name": "Gulf Coast Tech",
+        "description": "Gulf Coast Tech delivers custom software for healthcare clients.",
+        "contactEmail": "hr@gulfcoasttech.com",
+        "contactPhone": "555-010-0054"
+      }
+    },
+    {
+      "id": "55",
+      "title": "Mobile App UI/UX Designer",
+      "type": "Full-Time",
+      "description": "Create intuitive wireframes and interactive prototypes for iOS and Android apps.",
+      "location": "Los Angeles, CA",
+      "salary": "$85K - $100K",
+      "company": {
+        "name": "Visionary Apps",
+        "description": "Visionary Apps creates user-centered mobile app experiences.",
+        "contactEmail": "design@visionaryapps.com",
+        "contactPhone": "555-010-0055"
+      }
+    },
+    {
+      "id": "56",
+      "title": "Python Data Analyst",
+      "type": "Full-Time",
+      "description": "Perform statistical analysis and create data visualization dashboards using Python and Pandas.",
+      "location": "Atlanta, GA",
+      "salary": "$75K - $90K",
+      "company": {
+        "name": "Insight Analytics",
+        "description": "Insight Analytics turns complex data into actionable business intelligence.",
+        "contactEmail": "jobs@insightanalytics.com",
+        "contactPhone": "555-010-0056"
+      }
+    },
+    {
+      "id": "57",
+      "title": "Senior Java Developer",
+      "type": "Full-Time",
+      "description": "Build back-end microservices and secure transaction gateways in Java.",
+      "location": "Pittsburgh, PA",
+      "salary": "$110K - $125K",
+      "company": {
+        "name": "Steel City Tech",
+        "description": "Steel City Tech builds financial and banking applications.",
+        "contactEmail": "careers@steelcitytech.com",
+        "contactPhone": "555-010-0057"
+      }
+    },
+    {
+      "id": "58",
+      "title": "React.js Developer",
+      "type": "Part-Time",
+      "description": "Develop responsive web components for an existing educational dashboard.",
+      "location": "Remote",
+      "salary": "$50K - $65K",
+      "company": {
+        "name": "EduTech Global",
+        "description": "EduTech Global builds e-learning solutions for students worldwide.",
+        "contactEmail": "jobs@edutechglobal.com",
+        "contactPhone": "555-010-0058"
+      }
+    },
+    {
+      "id": "59",
+      "title": "Sitecore CMS Developer",
+      "type": "Full-Time",
+      "description": "Develop customized Sitecore solutions for corporate enterprise portals.",
+      "location": "Hartford, CT",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "Insurance Digital",
+        "description": "Insurance Digital specializes in web tools for financial services.",
+        "contactEmail": "hr@insurancedigital.com",
+        "contactPhone": "555-010-0059"
+      }
+    },
+    {
+      "id": "60",
+      "title": "Full Stack Developer (MERN)",
+      "type": "Full-Time",
+      "description": "Build MongoDB, Express, React, and Node.js solutions for e-commerce clients.",
+      "location": "Las Vegas, NV",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "Vegas Web Labs",
+        "description": "Vegas Web Labs creates digital products for entertainment brands.",
+        "contactEmail": "info@vegasweblabs.com",
+        "contactPhone": "555-010-0060"
+      }
+    },
+    {
+      "id": "61",
+      "title": "Security Operations Center (SOC) Analyst",
+      "type": "Full-Time",
+      "description": "Monitor system alerts, analyze security breaches, and handle incident responses.",
+      "location": "San Antonio, TX",
+      "salary": "$75K - $90K",
+      "company": {
+        "name": "CyberShield Tech",
+        "description": "CyberShield Tech monitors and defends commercial networks.",
+        "contactEmail": "soc@cybershield.com",
+        "contactPhone": "555-010-0061"
+      }
+    },
+    {
+      "id": "62",
+      "title": "Junior Front-End Developer",
+      "type": "Full-Time",
+      "description": "Assist senior developers in implementing HTML/CSS layouts and React scripts.",
+      "location": "Portland, OR",
+      "salary": "$55K - $65K",
+      "company": {
+        "name": "Rose City Interactive",
+        "description": "Rose City Interactive creates web designs for non-profits.",
+        "contactEmail": "jobs@rosecityinteractive.com",
+        "contactPhone": "555-010-0062"
+      }
+    },
+    {
+      "id": "63",
+      "title": "Kubernetes Infrastructure Specialist",
+      "type": "Full-Time",
+      "description": "Manage containerized deployments, Helm charts, and cluster scaling in cloud settings.",
+      "location": "San Francisco, CA",
+      "salary": "$140K - $160K",
+      "company": {
+        "name": "KubeOps",
+        "description": "KubeOps builds specialized Kubernetes automation software.",
+        "contactEmail": "careers@kubeops.io",
+        "contactPhone": "555-010-0063"
+      }
+    },
+    {
+      "id": "64",
+      "title": "React Front-End Engineer",
+      "type": "Full-Time",
+      "description": "Develop high-speed web apps with Next.js, Redux, and modern web frameworks.",
+      "location": "Salt Lake City, UT",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "Wasatch Digital",
+        "description": "Wasatch Digital creates custom SaaS platforms.",
+        "contactEmail": "hr@wasatchdigital.com",
+        "contactPhone": "555-010-0064"
+      }
+    },
+    {
+      "id": "65",
+      "title": "Salesforce Developer",
+      "type": "Full-Time",
+      "description": "Develop custom Apex controllers and Lightning Web Components (LWC) for CRM solutions.",
+      "location": "Indianapolis, IN",
+      "salary": "$95K - $115K",
+      "company": {
+        "name": "CRM Dynamics",
+        "description": "CRM Dynamics implements customized enterprise workflow solutions.",
+        "contactEmail": "careers@crmdynamics.com",
+        "contactPhone": "555-010-0065"
+      }
+    },
+    {
+      "id": "66",
+      "title": "Swift Mobile Engineer",
+      "type": "Full-Time",
+      "description": "Craft engaging iOS user experiences with SwiftUI and CoreData.",
+      "location": "Boulder, CO",
+      "salary": "$100K - $120K",
+      "company": {
+        "name": "Flatiron Apps",
+        "description": "Flatiron Apps builds fitness and health tracker applications.",
+        "contactEmail": "jobs@flatironapps.com",
+        "contactPhone": "555-010-0066"
+      }
+    },
+    {
+      "id": "67",
+      "title": "Angular Front-End Developer",
+      "type": "Full-Time",
+      "description": "Build single-page web applications with Angular 15+, RxJS, and TypeScript.",
+      "location": "Kansas City, MO",
+      "salary": "$85K - $95K",
+      "company": {
+        "name": "Midland Systems",
+        "description": "Midland Systems builds workflow systems for logistics operators.",
+        "contactEmail": "hr@midlandsystems.com",
+        "contactPhone": "555-010-0067"
+      }
+    },
+    {
+      "id": "68",
+      "title": "Senior Django Engineer",
+      "type": "Full-Time",
+      "description": "Design RESTful APIs using Django REST Framework and Docker.",
+      "location": "Chicago, IL",
+      "salary": "$110K - $125K",
+      "company": {
+        "name": "WindyCity Code",
+        "description": "WindyCity Code delivers reliable web backends for enterprise apps.",
+        "contactEmail": "careers@windycitycode.com",
+        "contactPhone": "555-010-0068"
+      }
+    },
+    {
+      "id": "69",
+      "title": "Game Developer (Unity)",
+      "type": "Full-Time",
+      "description": "Develop 2D and 3D mobile games using Unity and C#.",
+      "location": "Austin, TX",
+      "salary": "$85K - $105K",
+      "company": {
+        "name": "Pixel Play Interactive",
+        "description": "Pixel Play creates mobile game titles enjoyed by millions globally.",
+        "contactEmail": "jobs@pixelplay.com",
+        "contactPhone": "555-010-0069"
+      }
+    },
+    {
+      "id": "70",
+      "title": "Front-End Developer (WebGL / Three.js)",
+      "type": "Full-Time",
+      "description": "Create 3D web visualizations and interactive canvas experiences using Three.js.",
+      "location": "New York, NY",
+      "salary": "$110K - $130K",
+      "company": {
+        "name": "3D Canvas Labs",
+        "description": "3D Canvas Labs produces immersive 3D web experiences.",
+        "contactEmail": "careers@3dcanvas.io",
+        "contactPhone": "555-010-0070"
+      }
+    },
+    {
+      "id": "71",
+      "title": "React Frontend Architect",
+      "type": "Full-Time",
+      "description": "Lead architecture decisions across large-scale web applications built with React.",
+      "location": "Boston, MA",
+      "salary": "$140K - $160K",
+      "company": {
+        "name": "Harbor Tech Group",
+        "description": "Harbor Tech Group provides enterprise digital platforms.",
+        "contactEmail": "jobs@harbortech.com",
+        "contactPhone": "555-010-0071"
+      }
+    },
+    {
+      "id": "72",
+      "title": "Node.js Microservices Engineer",
+      "type": "Full-Time",
+      "description": "Build enterprise REST APIs using Node.js, Express, and Redis.",
+      "location": "Phoenix, AZ",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "Desert Digital",
+        "description": "Desert Digital builds scalable server infrastructure for e-commerce.",
+        "contactEmail": "recruiting@desertdigital.com",
+        "contactPhone": "555-010-0072"
+      }
+    },
+    {
+      "id": "73",
+      "title": "Senior Linux Systems Engineer",
+      "type": "Full-Time",
+      "description": "Maintain Linux servers, optimize network configurations, and write Bash/Python scripts.",
+      "location": "Columbus, OH",
+      "salary": "$100K - $120K",
+      "company": {
+        "name": "Buckeye Server Solutions",
+        "description": "Buckeye Server Solutions provides managed hosting infrastructure.",
+        "contactEmail": "careers@buckeyeservers.com",
+        "contactPhone": "555-010-0073"
+      }
+    },
+    {
+      "id": "74",
+      "title": "Full Stack Developer (Ruby & React)",
+      "type": "Full-Time",
+      "description": "Maintain Ruby on Rails APIs while developing rich React user interfaces.",
+      "location": "Remote",
+      "salary": "$100K - $115K",
+      "company": {
+        "name": "CloudFlex Technologies",
+        "description": "CloudFlex delivers modern software solutions for remote teams.",
+        "contactEmail": "jobs@cloudflex.io",
+        "contactPhone": "555-010-0074"
+      }
+    },
+    {
+      "id": "75",
+      "title": "Flutter Cross-Platform Developer",
+      "type": "Full-Time",
+      "description": "Build high-performance mobile software using Flutter and Dart.",
+      "location": "Miami, FL",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "SunCode Mobile",
+        "description": "SunCode Mobile builds customized apps for travel and hospitality.",
+        "contactEmail": "info@suncodemobile.com",
+        "contactPhone": "555-010-0075"
+      }
+    },
+    {
+      "id": "76",
+      "title": "Front-End Developer (Bootstrap / Sass)",
+      "type": "Full-Time",
+      "description": "Build responsive websites using Bootstrap 5, Sass, and clean JavaScript.",
+      "location": "Cleveland, OH",
+      "salary": "$65K - $75K",
+      "company": {
+        "name": "Forest City Media",
+        "description": "Forest City Media is a digital marketing agency.",
+        "contactEmail": "jobs@forestcitymedia.com",
+        "contactPhone": "555-010-0076"
+      }
+    },
+    {
+      "id": "77",
+      "title": "Rust Systems Developer",
+      "type": "Full-Time",
+      "description": "Develop high-throughput networking components using Rust.",
+      "location": "San Jose, CA",
+      "salary": "$135K - $155K",
+      "company": {
+        "name": "RustCore Systems",
+        "description": "RustCore Systems builds memory-safe infrastructure software.",
+        "contactEmail": "careers@rustcore.io",
+        "contactPhone": "555-010-0077"
+      }
+    },
+    {
+      "id": "78",
+      "title": "Senior Web Security Analyst",
+      "type": "Full-Time",
+      "description": "Audit web apps, perform penetration testing, and resolve security flaws.",
+      "location": "Washington, DC",
+      "salary": "$120K - $140K",
+      "company": {
+        "name": "Capital Security",
+        "description": "Capital Security performs web application pen-testing.",
+        "contactEmail": "jobs@capitalsecurity.com",
+        "contactPhone": "555-010-0078"
+      }
+    },
+    {
+      "id": "79",
+      "title": "React.js Developer",
+      "type": "Full-Time",
+      "description": "Build responsive user interfaces for modern web applications using React.",
+      "location": "Sacramento, CA",
+      "salary": "$85K - $95K",
+      "company": {
+        "name": "Valley Web Tech",
+        "description": "Valley Web Tech builds enterprise solutions for California businesses.",
+        "contactEmail": "jobs@valleywebtech.com",
+        "contactPhone": "555-010-0079"
+      }
+    },
+    {
+      "id": "80",
+      "title": "Data Scientist (Python / TensorFlow)",
+      "type": "Full-Time",
+      "description": "Train predictive models, analyze large data sets, and deploy AI pipelines.",
+      "location": "Seattle, WA",
+      "salary": "$125K - $145K",
+      "company": {
+        "name": "Predictive AI Labs",
+        "description": "Predictive AI Labs specializes in predictive software tools.",
+        "contactEmail": "careers@predictiveai.com",
+        "contactPhone": "555-010-0080"
+      }
+    },
+    {
+      "id": "81",
+      "title": "API Integration Specialist",
+      "type": "Full-Time",
+      "description": "Connect third-party RESTful APIs with internal backends using Node.js.",
+      "location": "Dallas, TX",
+      "salary": "$80K - $92K",
+      "company": {
+        "name": "ConnectWorks",
+        "description": "ConnectWorks specializes in enterprise API management.",
+        "contactEmail": "hr@connectworks.io",
+        "contactPhone": "555-010-0081"
+      }
+    },
+    {
+      "id": "82",
+      "title": "React Native Mobile Developer",
+      "type": "Full-Time",
+      "description": "Develop mobile applications for iOS and Android using React Native and Redux.",
+      "location": "Denver, CO",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "MileHigh Apps",
+        "description": "MileHigh Apps crafts cross-platform mobile utilities.",
+        "contactEmail": "jobs@milehighapps.com",
+        "contactPhone": "555-010-0082"
+      }
+    },
+    {
+      "id": "83",
+      "title": "Full Stack PHP / Vue.js Developer",
+      "type": "Full-Time",
+      "description": "Build custom web applications using PHP, Laravel, and Vue.js.",
+      "location": "Milwaukee, WI",
+      "salary": "$75K - $88K",
+      "company": {
+        "name": "BrewCity Web",
+        "description": "BrewCity Web delivers digital solutions for businesses across the Midwest.",
+        "contactEmail": "careers@brewcityweb.com",
+        "contactPhone": "555-010-0083"
+      }
+    },
+    {
+      "id": "84",
+      "title": "Senior Front-End Engineer",
+      "type": "Full-Time",
+      "description": "Optimize web page load performance, accessibility, and UI responsiveness.",
+      "location": "San Francisco, CA",
+      "salary": "$130K - $150K",
+      "company": {
+        "name": "SpeedyWeb Tech",
+        "description": "SpeedyWeb specializes in web performance and frontend optimization.",
+        "contactEmail": "jobs@speedyweb.io",
+        "contactPhone": "555-010-0084"
+      }
+    },
+    {
+      "id": "85",
+      "title": "Android Developer (Kotlin)",
+      "type": "Full-Time",
+      "description": "Maintain existing native Android codebases and implement new features.",
+      "location": "Charlotte, NC",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "QueenCity Mobile",
+        "description": "QueenCity Mobile creates native mobile applications.",
+        "contactEmail": "hr@queencitymobile.com",
+        "contactPhone": "555-010-0085"
+      }
+    },
+    {
+      "id": "86",
+      "title": "DevOps Engineer (AWS & Terraform)",
+      "type": "Full-Time",
+      "description": "Automate cloud resources using Terraform and manage AWS deployments.",
+      "location": "Austin, TX",
+      "salary": "$115K - $135K",
+      "company": {
+        "name": "TerraCloud Solutions",
+        "description": "TerraCloud offers Infrastructure as Code consulting.",
+        "contactEmail": "careers@terracloud.io",
+        "contactPhone": "555-010-0086"
+      }
+    },
+    {
+      "id": "87",
+      "title": "React Front-End Lead",
+      "type": "Full-Time",
+      "description": "Lead front-end web architecture and mentor junior developers in React best practices.",
+      "location": "Philadelphia, PA",
+      "salary": "$125K - $140K",
+      "company": {
+        "name": "Liberty Web Studio",
+        "description": "Liberty Web Studio creates custom software platforms.",
+        "contactEmail": "jobs@libertyweb.com",
+        "contactPhone": "555-010-0087"
+      }
+    },
+    {
+      "id": "88",
+      "title": "Backend Python / FastAPI Engineer",
+      "type": "Full-Time",
+      "description": "Build high-speed asynchronous REST APIs using Python and FastAPI.",
+      "location": "Remote",
+      "salary": "$95K - $110K",
+      "company": {
+        "name": "FastPy Solutions",
+        "description": "FastPy builds modern API solutions for SaaS tools.",
+        "contactEmail": "careers@fastpy.io",
+        "contactPhone": "555-010-0088"
+      }
+    },
+    {
+      "id": "89",
+      "title": "Angular Specialist",
+      "type": "Full-Time",
+      "description": "Develop client-side web applications using modern Angular frameworks.",
+      "location": "Memphis, TN",
+      "salary": "$80K - $92K",
+      "company": {
+        "name": "RiverCity Tech",
+        "description": "RiverCity Tech delivers custom software solutions.",
+        "contactEmail": "jobs@rivercitytech.com",
+        "contactPhone": "555-010-0089"
+      }
+    },
+    {
+      "id": "90",
+      "title": "Manual QA Tester",
+      "type": "Full-Time",
+      "description": "Execute manual test cases, track bugs, and verify software releases.",
+      "location": "Orlando, FL",
+      "salary": "$50K - $62K",
+      "company": {
+        "name": "Quality Assurance Hub",
+        "description": "Quality Assurance Hub offers software verification services.",
+        "contactEmail": "hr@qahub.com",
+        "contactPhone": "555-010-0090"
+      }
+    },
+    {
+      "id": "91",
+      "title": "Senior Next.js Full Stack Engineer",
+      "type": "Full-Time",
+      "description": "Develop full stack serverless web applications using Next.js App Router and Prisma.",
+      "location": "New York, NY",
+      "salary": "$130K - $150K",
+      "company": {
+        "name": "NextGen Software",
+        "description": "NextGen Software builds scalable modern web applications.",
+        "contactEmail": "careers@nextgensoft.com",
+        "contactPhone": "555-010-0091"
+      }
+    },
+    {
+      "id": "92",
+      "title": "Elixir / Phoenix Backend Developer",
+      "type": "Full-Time",
+      "description": "Build real-time backend systems using Elixir and Phoenix LiveView.",
+      "location": "Remote",
+      "salary": "$115K - $130K",
+      "company": {
+        "name": "RealTime Cloud",
+        "description": "RealTime Cloud specializes in low-latency communication tools.",
+        "contactEmail": "jobs@realtimecloud.io",
+        "contactPhone": "555-010-0092"
+      }
+    },
+    {
+      "id": "93",
+      "title": "E-commerce Shopify Developer",
+      "type": "Part-Time",
+      "description": "Customize Liquid themes, write private apps, and manage store setups.",
+      "location": "Remote",
+      "salary": "$45K - $60K",
+      "company": {
+        "name": "ShopBoost Studio",
+        "description": "ShopBoost helps online merchants expand their brand footprint.",
+        "contactEmail": "hello@shopboost.dev",
+        "contactPhone": "555-010-0093"
+      }
+    },
+    {
+      "id": "94",
+      "title": "Front-End Developer (React & TypeScript)",
+      "type": "Full-Time",
+      "description": "Develop typed React applications with clean components and unit tests.",
+      "location": "Chicago, IL",
+      "salary": "$90K - $105K",
+      "company": {
+        "name": "TypeDev Studios",
+        "description": "TypeDev creates reliable, robust web platforms.",
+        "contactEmail": "careers@typedev.com",
+        "contactPhone": "555-010-0094"
+      }
+    },
+    {
+      "id": "95",
+      "title": "GraphQL Backend Developer",
+      "type": "Full-Time",
+      "description": "Build flexible GraphQL APIs using Node.js, Apollo Server, and MongoDB.",
+      "location": "Atlanta, GA",
+      "salary": "$100K - $115K",
+      "company": {
+        "name": "GraphTech Labs",
+        "description": "GraphTech Labs builds modern backend infrastructures.",
+        "contactEmail": "jobs@graphtech.io",
+        "contactPhone": "555-010-0095"
+      }
+    },
+    {
+      "id": "96",
+      "title": "Cloud Security Specialist",
+      "type": "Full-Time",
+      "description": "Implement cloud security controls, IAM policies, and audit logs across AWS.",
+      "location": "Seattle, WA",
+      "salary": "$125K - $145K",
+      "company": {
+        "name": "CloudGuard Tech",
+        "description": "CloudGuard offers cloud infrastructure security and audits.",
+        "contactEmail": "hr@cloudguard.com",
+        "contactPhone": "555-010-0096"
+      }
+    },
+    {
+      "id": "97",
+      "title": "Senior React Developer",
+      "type": "Full-Time",
+      "description": "Build high-performance web applications using React, Context API, and CSS-in-JS.",
+      "location": "Los Angeles, CA",
+      "salary": "$115K - $130K",
+      "company": {
+        "name": "Pacific Interactive",
+        "description": "Pacific Interactive develops software solutions for entertainment brands.",
+        "contactEmail": "jobs@pacificinteractive.com",
+        "contactPhone": "555-010-0097"
+      }
+    },
+    {
+      "id": "98",
+      "title": "Golang Backend Engineer",
+      "type": "Full-Time",
+      "description": "Develop low-latency APIs and concurrent microservices using Go.",
+      "location": "Austin, TX",
+      "salary": "$110K - $130K",
+      "company": {
+        "name": "GoEngine Labs",
+        "description": "GoEngine focuses on distributed cloud platforms.",
+        "contactEmail": "careers@goengine.io",
+        "contactPhone": "555-010-0098"
+      }
+    },
+    {
+      "id": "99",
+      "title": "Vue.js Front-End Developer",
+      "type": "Full-Time",
+      "description": "Construct accessible single-page web applications using Vue 3 and Pinia.",
+      "location": "Boston, MA",
+      "salary": "$85K - $100K",
+      "company": {
+        "name": "BayState Web Group",
+        "description": "BayState Web Group builds web applications for public services.",
+        "contactEmail": "jobs@baystateweb.com",
+        "contactPhone": "555-010-0099"
+      }
+    },
+    {
+      "id": "100",
+      "title": "Full Stack Engineer (React, Node & AWS)",
+      "type": "Full-Time",
+      "description": "Architect and deploy end-to-end web applications with React on the front end and Node/AWS on the back end.",
+      "location": "San Francisco, CA",
+      "salary": "$135K - $155K",
+      "company": {
+        "name": "GoldenGate Software",
+        "description": "GoldenGate Software delivers enterprise cloud platforms.",
+        "contactEmail": "careers@goldengatesoft.com",
+        "contactPhone": "555-010-0100"
+      }
+    }
+  ]
+}
